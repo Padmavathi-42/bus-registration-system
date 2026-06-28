@@ -1,0 +1,14 @@
+{
+  "name": "college-bus-registration",
+  "version": "1.0.0",
+  "description": "College Bus Registration System using MERN Stack",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix backend && npm install --prefix frontend --legacy-peer-deps",
+    "server": "npm run start --prefix backend",
+    "client": "npm run dev --prefix frontend",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
